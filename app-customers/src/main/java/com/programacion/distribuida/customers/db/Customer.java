@@ -1,12 +1,9 @@
 package com.programacion.distribuida.customers.db;
 
-import jakarta.json.bind.annotation.JsonbTransient;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
-
-import java.util.List;
 
 @Entity
 @Table(name = "customer")
@@ -25,9 +22,4 @@ public class Customer {
 
     @Version
     private Integer version;
-
-    @OneToMany(mappedBy = "customer")
-    @JsonbTransient
-    @ToString.Exclude
-    private List<PurchaseOrder> purchaseOrders;
 }

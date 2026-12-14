@@ -1,4 +1,3 @@
--- Esquema de customers segun documentacion de base de datos:
 -- customer, purchaseorder, lineitem
 
 CREATE TABLE IF NOT EXISTS customer (
